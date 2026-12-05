@@ -1,0 +1,68 @@
+{
+  "parts": {
+    "case": { "label": "Case frame", "role": "Holds and cools every component" },
+    "psu": { "label": "Power supply", "role": "Feeds stable power to the system" },
+    "motherboard": { "label": "Motherboard", "role": "Connects every part together" },
+    "cpu": { "label": "Processor", "role": "Runs your applications" },
+    "cooler": { "label": "CPU cooler", "role": "Keeps the processor cool and quiet" },
+    "aio": { "label": "Liquid cooling", "role": "Radiator and pump block with display" },
+    "ram": { "label": "Memory", "role": "Working space for open tasks" },
+    "gpu": { "label": "Graphics card", "role": "Draws graphics and runs AI models" },
+    "ssd": { "label": "Storage", "role": "Fast drives for system and data" },
+    "nic": { "label": "Network card", "role": "10 GbE link to your network" },
+    "fans": { "label": "Case fans", "role": "Move air through the case" },
+    "cables": { "label": "Cables", "role": "Power and data wiring" },
+    "glass": { "label": "Glass side panel", "role": "Closes the build and shows it off" },
+    "monitors": { "label": "Monitor wall", "role": "Many screens for a trading desk" }
+  },
+  "builds": [
+    {
+      "id": "desktop",
+      "name": "Simple Desktop",
+      "tagline": "A clean, quiet PC for home, office and study.",
+      "accent": "#00BFFF",
+      "parts": ["case", "psu", "motherboard", "cpu", "cooler", "ram", "gpu", "ssd", "fans", "cables", "glass"],
+      "layout": { "size": [4.4, 4.6, 2.2], "ram": 2, "gpus": 1, "drives": 0, "frontFans": 2, "rearFans": 1, "topFans": 0 },
+      "specs": [
+        { "label": "Processor", "value": "6–8 core CPU" },
+        { "label": "Memory", "value": "16–32 GB RAM" },
+        { "label": "Graphics", "value": "Mid-range GPU" },
+        { "label": "Storage", "value": "1 TB NVMe" },
+        { "label": "Cooling", "value": "Quiet air cooling" }
+      ],
+      "extras": []
+    },
+    {
+      "id": "rag",
+      "name": "Enterprise RAG",
+      "tagline": "Your documents, your AI, your hardware.",
+      "accent": "#8B6CFF",
+      "parts": ["case", "psu", "motherboard", "cpu", "cooler", "ram", "gpu", "ssd", "nic", "fans", "cables", "glass"],
+      "layout": { "size": [4.8, 5.4, 2.4], "ram": 8, "gpus": 4, "drives": 3, "frontFans": 3, "rearFans": 1, "topFans": 3 },
+      "specs": [
+        { "label": "Graphics", "value": "Multi-GPU, up to 4" },
+        { "label": "Memory", "value": "256–512 GB ECC RAM" },
+        { "label": "Storage", "value": "8–16 TB NVMe" },
+        { "label": "Workload", "value": "Local LLM + vector database" },
+        { "label": "Network", "value": "10 GbE" }
+      ],
+      "extras": ["graph"]
+    },
+    {
+      "id": "trading",
+      "name": "High-End Trading",
+      "tagline": "Many screens, fast response, quiet and reliable.",
+      "accent": "#FFB22E",
+      "parts": ["case", "psu", "motherboard", "cpu", "aio", "ram", "gpu", "ssd", "fans", "cables", "glass", "monitors"],
+      "layout": { "size": [4.6, 5.0, 2.2], "ram": 4, "gpus": 2, "drives": 1, "frontFans": 3, "rearFans": 1, "topFans": 0 },
+      "specs": [
+        { "label": "Processor", "value": "High-clock CPU" },
+        { "label": "Memory", "value": "64–128 GB RAM" },
+        { "label": "Graphics", "value": "Multi-GPU for 6–8 displays" },
+        { "label": "Network", "value": "Low-latency networking" },
+        { "label": "Reliability", "value": "UPS and quiet cooling" }
+      ],
+      "extras": ["monitors"]
+    }
+  ]
+}

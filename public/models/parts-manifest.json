@@ -1,0 +1,17 @@
+{
+  "_readme": "To replace a placeholder with a real model, put the GLB in public/models/ and set its path below, e.g. \"gpu\": \"/models/gpu.glb\". Use a key like \"rag/case\" to override one build only. Models are auto-fitted to the placeholder's size. Name spinning meshes 'rotor...' (they spin on their local Z axis).",
+  "overrides": {
+    "case": null,
+    "psu": null,
+    "motherboard": null,
+    "cpu": null,
+    "cooler": null,
+    "aio": null,
+    "ram": null,
+    "gpu": null,
+    "ssd": null,
+    "nic": null,
+    "fans": null,
+    "glass": null
+  }
+}

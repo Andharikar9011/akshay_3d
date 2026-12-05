@@ -1,0 +1,45 @@
+{
+  "_readme": "DUMMY catalogue. Names, specs and digit counts are placeholders until the owner's Google Sheet is connected (SITE.apiUrl).",
+  "products": [
+    { "id": "case-compact", "category": "cabinet", "brand": "Sample", "name": "Compact Cabinet", "shortSpecs": ["Fits up to Micro-ATX", "GPU up to 320 mm", "Cooler up to 155 mm"], "compat": { "maxBoardSize": "Micro-ATX", "maxGpuLengthMm": 320, "maxCoolerHeightMm": 155 }, "model": { "size": [4.0, 4.2, 2.1] }, "priceDigits": 4, "stock": "in" },
+    { "id": "case-mid", "category": "cabinet", "brand": "Sample", "name": "Mid Tower Cabinet", "shortSpecs": ["Fits up to ATX", "GPU up to 360 mm", "Cooler up to 170 mm"], "compat": { "maxBoardSize": "ATX", "maxGpuLengthMm": 360, "maxCoolerHeightMm": 170 }, "model": { "size": [4.4, 4.6, 2.2] }, "priceDigits": 4, "stock": "in" },
+    { "id": "case-tower", "category": "cabinet", "brand": "Sample", "name": "Full Tower Cabinet", "shortSpecs": ["Fits up to E-ATX", "GPU up to 420 mm", "Cooler up to 185 mm"], "compat": { "maxBoardSize": "E-ATX", "maxGpuLengthMm": 420, "maxCoolerHeightMm": 185 }, "model": { "size": [4.8, 5.4, 2.4] }, "priceDigits": 5, "stock": "order" },
+
+    { "id": "mb-1700-matx", "category": "motherboard", "brand": "Sample", "name": "LGA1700 Micro-ATX Board (DDR4)", "shortSpecs": ["Socket LGA1700", "DDR4", "Micro-ATX"], "compat": { "socket": "LGA1700", "memoryType": "DDR4", "formFactor": "Micro-ATX" }, "priceDigits": 4, "stock": "in" },
+    { "id": "mb-1700-atx", "category": "motherboard", "brand": "Sample", "name": "LGA1700 ATX Board (DDR5)", "shortSpecs": ["Socket LGA1700", "DDR5", "ATX"], "compat": { "socket": "LGA1700", "memoryType": "DDR5", "formFactor": "ATX" }, "priceDigits": 5, "stock": "in" },
+    { "id": "mb-am5-itx", "category": "motherboard", "brand": "Sample", "name": "AM5 Mini-ITX Board", "shortSpecs": ["Socket AM5", "DDR5", "Mini-ITX"], "compat": { "socket": "AM5", "memoryType": "DDR5", "formFactor": "Mini-ITX" }, "priceDigits": 5, "stock": "low" },
+    { "id": "mb-am5-atx", "category": "motherboard", "brand": "Sample", "name": "AM5 ATX Board", "shortSpecs": ["Socket AM5", "DDR5", "ATX"], "compat": { "socket": "AM5", "memoryType": "DDR5", "formFactor": "ATX" }, "priceDigits": 5, "stock": "in" },
+    { "id": "mb-str5", "category": "motherboard", "brand": "Sample", "name": "sTR5 Workstation Board", "shortSpecs": ["Socket sTR5", "DDR5", "E-ATX"], "compat": { "socket": "sTR5", "memoryType": "DDR5", "formFactor": "E-ATX" }, "priceDigits": 5, "stock": "order" },
+
+    { "id": "cpu-1700-6", "category": "cpu", "brand": "Sample", "name": "6-core Processor (LGA1700)", "shortSpecs": ["Socket LGA1700", "6 cores", "65 W"], "compat": { "socket": "LGA1700", "powerDrawW": 65 }, "priceDigits": 5, "stock": "in" },
+    { "id": "cpu-1700-16", "category": "cpu", "brand": "Sample", "name": "16-core Processor (LGA1700)", "shortSpecs": ["Socket LGA1700", "16 cores", "180 W"], "compat": { "socket": "LGA1700", "powerDrawW": 180 }, "priceDigits": 5, "stock": "in" },
+    { "id": "cpu-am5-6", "category": "cpu", "brand": "Sample", "name": "6-core Processor (AM5)", "shortSpecs": ["Socket AM5", "6 cores", "65 W"], "compat": { "socket": "AM5", "powerDrawW": 65 }, "priceDigits": 5, "stock": "in" },
+    { "id": "cpu-am5-16", "category": "cpu", "brand": "Sample", "name": "16-core Processor (AM5)", "shortSpecs": ["Socket AM5", "16 cores", "170 W"], "compat": { "socket": "AM5", "powerDrawW": 170 }, "priceDigits": 5, "stock": "low" },
+    { "id": "cpu-str5", "category": "cpu", "brand": "Sample", "name": "32-core Workstation Processor", "shortSpecs": ["Socket sTR5", "32 cores", "350 W"], "compat": { "socket": "sTR5", "powerDrawW": 350 }, "priceDigits": 6, "stock": "order" },
+
+    { "id": "psu-450", "category": "psu", "brand": "Sample", "name": "450 W Power Supply", "shortSpecs": ["450 W"], "compat": { "psuWatts": 450 }, "priceDigits": 4, "stock": "in" },
+    { "id": "psu-650", "category": "psu", "brand": "Sample", "name": "650 W Power Supply", "shortSpecs": ["650 W"], "compat": { "psuWatts": 650 }, "priceDigits": 4, "stock": "in" },
+    { "id": "psu-850", "category": "psu", "brand": "Sample", "name": "850 W Power Supply", "shortSpecs": ["850 W"], "compat": { "psuWatts": 850 }, "priceDigits": 5, "stock": "in" },
+    { "id": "psu-1600", "category": "psu", "brand": "Sample", "name": "1600 W Power Supply", "shortSpecs": ["1600 W"], "compat": { "psuWatts": 1600 }, "priceDigits": 5, "stock": "order" },
+
+    { "id": "ram-d4-16", "category": "ram", "brand": "Sample", "name": "16 GB DDR4 Kit", "shortSpecs": ["DDR4", "2 × 8 GB"], "compat": { "memoryType": "DDR4" }, "model": { "sticks": 2 }, "priceDigits": 4, "stock": "in" },
+    { "id": "ram-d5-32", "category": "ram", "brand": "Sample", "name": "32 GB DDR5 Kit", "shortSpecs": ["DDR5", "2 × 16 GB"], "compat": { "memoryType": "DDR5" }, "model": { "sticks": 2 }, "priceDigits": 5, "stock": "in" },
+    { "id": "ram-d5-64ecc", "category": "ram", "brand": "Sample", "name": "64 GB DDR5 ECC Kit", "shortSpecs": ["DDR5 ECC", "2 × 32 GB"], "compat": { "memoryType": "DDR5" }, "model": { "sticks": 2 }, "priceDigits": 5, "stock": "order" },
+
+    { "id": "ssd-nvme-1", "category": "storage", "brand": "Sample", "name": "1 TB NVMe SSD", "shortSpecs": ["M.2 NVMe", "1 TB"], "model": { "type": "nvme" }, "priceDigits": 4, "stock": "in" },
+    { "id": "ssd-nvme-2", "category": "storage", "brand": "Sample", "name": "2 TB NVMe SSD", "shortSpecs": ["M.2 NVMe", "2 TB"], "model": { "type": "nvme" }, "priceDigits": 5, "stock": "in" },
+    { "id": "ssd-sata-4", "category": "storage", "brand": "Sample", "name": "4 TB SATA SSD", "shortSpecs": ["2.5 inch SATA", "4 TB"], "model": { "type": "sata" }, "priceDigits": 5, "stock": "out" },
+
+    { "id": "gpu-entry", "category": "gpu", "brand": "Sample", "name": "Entry Graphics Card", "shortSpecs": ["8 GB", "240 mm", "115 W"], "compat": { "gpuLengthMm": 240, "powerDrawW": 115 }, "model": { "scale": 0.74, "fans": 2 }, "priceDigits": 5, "stock": "in" },
+    { "id": "gpu-mid", "category": "gpu", "brand": "Sample", "name": "Mid-range Graphics Card", "shortSpecs": ["12 GB", "300 mm", "220 W"], "compat": { "gpuLengthMm": 300, "powerDrawW": 220 }, "model": { "scale": 0.9, "fans": 3 }, "priceDigits": 5, "stock": "in" },
+    { "id": "gpu-high", "category": "gpu", "brand": "Sample", "name": "High-end Graphics Card", "shortSpecs": ["24 GB", "340 mm", "450 W"], "compat": { "gpuLengthMm": 340, "powerDrawW": 450 }, "model": { "scale": 1, "fans": 3 }, "priceDigits": 6, "stock": "low" },
+    { "id": "gpu-ws", "category": "gpu", "brand": "Sample", "name": "Workstation Graphics Card", "shortSpecs": ["48 GB", "270 mm", "300 W"], "compat": { "gpuLengthMm": 270, "powerDrawW": 300 }, "model": { "scale": 0.84, "fans": 2 }, "priceDigits": 6, "stock": "order" },
+
+    { "id": "cool-air-low", "category": "cooler", "brand": "Sample", "name": "Compact Air Cooler", "shortSpecs": ["120 mm tall", "AM5, LGA1700"], "compat": { "sockets": ["AM5", "LGA1700"], "coolerHeightMm": 120 }, "model": { "type": "air" }, "priceDigits": 4, "stock": "in" },
+    { "id": "cool-air-tall", "category": "cooler", "brand": "Sample", "name": "Tall Tower Air Cooler", "shortSpecs": ["165 mm tall", "AM5, LGA1700"], "compat": { "sockets": ["AM5", "LGA1700"], "coolerHeightMm": 165 }, "model": { "type": "air" }, "priceDigits": 4, "stock": "in" },
+    { "id": "cool-aio-360", "category": "cooler", "brand": "Sample", "name": "360 mm Liquid Cooler", "shortSpecs": ["360 mm radiator", "AM5, LGA1700, sTR5"], "compat": { "sockets": ["AM5", "LGA1700", "sTR5"] }, "model": { "type": "aio" }, "priceDigits": 5, "stock": "in" },
+
+    { "id": "fan-1", "category": "fan", "brand": "Sample", "name": "120 mm Fan", "shortSpecs": ["1 fan", "ARGB"], "model": { "count": 1 }, "priceDigits": 4, "stock": "in" },
+    { "id": "fan-3", "category": "fan", "brand": "Sample", "name": "120 mm Fan, 3-pack", "shortSpecs": ["3 fans", "ARGB"], "model": { "count": 3 }, "priceDigits": 4, "stock": "in" }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  { "id": "cabinet", "label": "Cabinet", "required": true, "maxQty": 1, "role": "Holds and cools every component" },
+  { "id": "motherboard", "label": "Motherboard", "required": true, "maxQty": 1, "role": "Connects every part together" },
+  { "id": "cpu", "label": "Processor", "required": true, "maxQty": 1, "role": "Runs your applications" },
+  { "id": "psu", "label": "Power supply", "required": true, "maxQty": 1, "role": "Feeds stable power to the system" },
+  { "id": "ram", "label": "RAM", "required": true, "maxQty": 4, "role": "Working space for open tasks" },
+  { "id": "storage", "label": "Storage", "required": true, "maxQty": 4, "role": "Drives for system and data" },
+  { "id": "gpu", "label": "Graphics card", "required": true, "maxQty": 4, "role": "Draws graphics and runs AI models" },
+  { "id": "cooler", "label": "CPU cooler", "required": true, "maxQty": 1, "role": "Keeps the processor cool" },
+  { "id": "fan", "label": "Case fans", "required": false, "maxQty": 3, "role": "Move air through the case" }
+]

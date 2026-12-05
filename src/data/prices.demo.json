@@ -1,0 +1,11 @@
+{
+  "case-compact": 4000, "case-mid": 6000, "case-tower": 15000,
+  "mb-1700-matx": 8000, "mb-1700-atx": 18000, "mb-am5-itx": 22000, "mb-am5-atx": 20000, "mb-str5": 70000,
+  "cpu-1700-6": 12000, "cpu-1700-16": 40000, "cpu-am5-6": 18000, "cpu-am5-16": 50000, "cpu-str5": 200000,
+  "psu-450": 3000, "psu-650": 6000, "psu-850": 11000, "psu-1600": 30000,
+  "ram-d4-16": 4000, "ram-d5-32": 10000, "ram-d5-64ecc": 30000,
+  "ssd-nvme-1": 6000, "ssd-nvme-2": 12000, "ssd-sata-4": 25000,
+  "gpu-entry": 25000, "gpu-mid": 55000, "gpu-high": 200000, "gpu-ws": 400000,
+  "cool-air-low": 2000, "cool-air-tall": 5000, "cool-aio-360": 14000,
+  "fan-1": 1000, "fan-3": 3000
+}

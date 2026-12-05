@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Quanta Computers | Build What's Next.</title>
+  <meta name="description" content="Quanta Computers, Pune. Hardware engineered around what you do: watch a custom PC build itself in 3D.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Quanta Computers">
+  <meta property="og:title" content="Quanta Computers | Build What's Next.">
+  <meta property="og:description" content="Quanta Computers, Pune. Hardware engineered around what you do: watch a custom PC build itself in 3D.">
+  <meta property="og:image" content="/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip" href="#builds">Skip to build options</a>
+  <header class="header">
+    <div>
+      <a class="brand" href="/" aria-label="Quanta home"><span class="wordmark">QUAN<em>TA</em></span></a>
+      <span class="tagline">Build What's Next.</span>
+    </div>
+    <div data-account></div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="PC build showcase">
+      <h1 class="sr-only">Quanta Computers: custom PCs built in Pune</h1>
+      <canvas class="scene" aria-hidden="true"></canvas>
+      <img class="poster" src="/pc-poster.svg" alt="Illustration of an assembled Quanta PC" width="480" height="480" loading="lazy">
+      <div class="tooltip" aria-hidden="true" hidden></div>
+      <p class="simnote" data-simnote hidden>Simulated data on screens</p>
+      <aside class="checklist" data-checklist aria-label="Build checklist"></aside>
+      <p class="sr-only" role="status" data-status></p>
+
+      <div class="dock">
+        <div class="selector" id="builds" role="group" aria-label="Choose a build" data-selector tabindex="-1"></div>
+        <a class="btn buy" href="/inventory" data-cta="inventory">Buy individual components →</a>
+        <section class="spec" data-spec aria-label="Build specifications"></section>
+      </div>
+    </section>
+  </main>
+
+  <a class="fab" href="/create" data-cta="create">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    Create your own PC
+  </a>
+
+  <footer class="footer" data-footer></footer>
+  <noscript><p class="fine" style="padding:24px">JavaScript is needed for the 3D showcase. Quanta Computers, Rahatani, Pimpri-Chinchwad, Pune.</p></noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

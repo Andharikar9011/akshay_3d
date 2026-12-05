@@ -1,0 +1,5 @@
+{
+  "desktop": { "cabinet": ["case-compact"], "motherboard": ["mb-1700-matx"], "cpu": ["cpu-1700-6"], "psu": ["psu-450"], "ram": ["ram-d4-16"], "storage": ["ssd-nvme-1"], "gpu": ["gpu-entry"], "cooler": ["cool-air-low"], "fan": ["fan-3"] },
+  "rag": { "cabinet": ["case-tower"], "motherboard": ["mb-str5"], "cpu": ["cpu-str5"], "psu": ["psu-1600"], "ram": ["ram-d5-64ecc", 4], "storage": ["ssd-nvme-2", 4], "gpu": ["gpu-ws", 2], "cooler": ["cool-aio-360"], "fan": ["fan-3", 2] },
+  "trading": { "cabinet": ["case-mid"], "motherboard": ["mb-am5-atx"], "cpu": ["cpu-am5-16"], "psu": ["psu-850"], "ram": ["ram-d5-32", 2], "storage": ["ssd-nvme-2", 2], "gpu": ["gpu-entry", 2], "cooler": ["cool-aio-360"], "fan": ["fan-3"] }
+}
