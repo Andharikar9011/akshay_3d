@@ -1,3 +1,4 @@
+import { withBase } from '../lib/base.js';
 import { SITE } from '../config/site.js';
 import { track } from '../lib/analytics.js';
 import { el } from './dom.js';
@@ -60,5 +61,5 @@ export function initFooter() {
         el('p', { class: 'contact' }, ...(contact.length ? contact : [el('span', { class: 'muted' }, 'Phone, email and hours coming soon.')])))),
     el('div', { class: 'footer__bar' },
       el('span', {}, `© ${SITE.copyrightYear} ${SITE.name}`),
-      el('span', { class: 'footer__legal' }, el('a', { href: '/privacy/' }, 'Privacy'), el('a', { href: '/terms/' }, 'Terms'))));
+      el('span', { class: 'footer__legal' }, el('a', { href: withBase('/privacy/') }, 'Privacy'), el('a', { href: withBase('/terms/') }, 'Terms'))));
 }

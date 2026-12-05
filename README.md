@@ -49,3 +49,11 @@ If real product IDs replace the sample ones, update `presets.json` to match.
 - Write the privacy policy; the sign-up and quote forms link to it.
 - Set the site's full URL in the `og:image` tag in `index.html`; social sites need an absolute address.
 - Run Lighthouse and test on a real mid-range Android phone.
+
+## Hosting (GitHub Pages)
+
+Every push to `main` builds and publishes the site (`.github/workflows/deploy.yml`).
+One-time setting on GitHub: Settings → Pages → Source → **GitHub Actions**.
+
+In code, wrap site paths such as `/privacy/` in `withBase()` (`src/lib/base.js`), because the site is
+served from a folder.

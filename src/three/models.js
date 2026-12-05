@@ -1,3 +1,4 @@
+import { withBase } from '../lib/base.js';
 import * as THREE from 'three';
 
 let manifest;
@@ -5,7 +6,7 @@ let loader;
 const cache = new Map();
 
 function getManifest() {
-  manifest ??= fetch('/models/parts-manifest.json').then((r) => r.json()).catch(() => ({ overrides: {} }));
+  manifest ??= fetch(withBase('/models/parts-manifest.json')).then((r) => r.json()).catch(() => ({ overrides: {} }));
   return manifest;
 }
 
@@ -37,7 +38,7 @@ export async function applyOverride(buildId, partId, pieces, file) {
   const url = file || overrides[`${buildId}/${partId}`] || overrides[partId];
   if (!url) return pieces;
   try {
-    if (!cache.has(url)) cache.set(url, (await getLoader()).loadAsync(url));
+    if (!cache.has(url)) cache.set(url, (await getLoader()).loadAsync(withBase(url)));
     const gltf = await cache.get(url);
     return pieces.map((placeholder) => {
       const model = gltf.scene.clone(true);

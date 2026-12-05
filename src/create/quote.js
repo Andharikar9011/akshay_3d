@@ -1,4 +1,5 @@
 // Quote: collect contact details if needed, fetch real totals, show it, hand over to WhatsApp.
+import { withBase } from '../lib/base.js';
 import { SITE } from '../config/site.js';
 import { api, DEMO } from '../lib/api.js';
 import { auth, parseMobile, isEmail } from '../lib/auth.js';
@@ -80,7 +81,7 @@ export function openQuote(selection) {
       },
     },
       name.row, mobile.row, email.row, trap,
-      el('label', { class: 'check' }, consent, el('span', {}, 'Quanta may store these details and contact me about this quote. ', el('a', { href: '/privacy/', target: '_blank' }, 'Privacy policy'))),
+      el('label', { class: 'check' }, consent, el('span', {}, 'Quanta may store these details and contact me about this quote. ', el('a', { href: withBase('/privacy/'), target: '_blank' }, 'Privacy policy'))),
       error,
       el('button', { class: 'btn btn--solid', type: 'submit' }, 'Show my quote'));
     body.replaceChildren(el('p', { class: 'muted' }, 'Tell us who the quote is for. Quanta follows up on WhatsApp.'), form);
@@ -91,7 +92,7 @@ export function openQuote(selection) {
       const product = selection.product(line.id);
       return { ...line, category: category(product.category).label, name: product.name, stock: product.stock };
     });
-    const text = message(quote, lines, customer, warnings, `${location.origin}/create/?b=${code}`);
+    const text = message(quote, lines, customer, warnings, `${location.origin}${withBase('/create/')}?b=${code}`);
     const after = el('p', { class: 'quote__after', role: 'status' });
     const send = SITE.whatsapp
       ? el('a', {

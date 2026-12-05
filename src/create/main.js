@@ -1,3 +1,4 @@
+import { withBase } from '../lib/base.js';
 import '../styles/base.css';
 import '../styles/create.css';
 import presets from '../data/presets.json';
@@ -42,7 +43,7 @@ async function showViewing() {
   if (!product || state.building) return;
   if (noWebgl) {
     $('fallback').replaceChildren(product.image
-      ? el('img', { src: product.image, alt: product.name })
+      ? el('img', { src: withBase(product.image), alt: product.name })
       : el('p', { class: 'muted' }, '3D preview is not available on this device. Product photo coming soon.'));
     return;
   }

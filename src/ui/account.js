@@ -1,3 +1,4 @@
+import { withBase } from '../lib/base.js';
 import { auth, parseMobile, isEmail } from '../lib/auth.js';
 import { api, DEMO } from '../lib/api.js';
 import { el, toast, createDialog, field } from './dom.js';
@@ -54,7 +55,7 @@ function createLoginDialog() {
     user.row, full.row, mobile.row, email.row, pass.row, trap,
     el('label', { class: 'check' }, consent, el('span', {},
       'I agree that Quanta may store these details to save my builds and contact me about quotes. ',
-      el('a', { href: '/privacy/', target: '_blank' }, 'Privacy policy'))),
+      el('a', { href: withBase('/privacy/'), target: '_blank' }, 'Privacy policy'))),
     upError,
     el('button', { class: 'btn btn--solid', type: 'submit' }, 'Create account'));
   onSubmit(signUp, upError, async () => {
@@ -144,7 +145,7 @@ async function openMyBuilds() {
     const builds = (await auth.savedBuilds()).filter((b) => /^\/(?!\/)/.test(b.link));
     body.replaceChildren(builds.length
       ? el('ul', { class: 'saved' }, ...builds.map((b) => el('li', {},
-          el('span', {}, el('a', { href: b.link }, b.name), b.quoteId && el('span', { class: 'fine' }, ` Quote #${b.quoteId}`)),
+          el('span', {}, el('a', { href: withBase(b.link) }, b.name), b.quoteId && el('span', { class: 'fine' }, ` Quote #${b.quoteId}`)),
           el('span', { class: 'muted' }, date.format(new Date(b.savedAt))))))
       : el('p', {}, 'No saved builds yet.'));
   } catch (error) {
